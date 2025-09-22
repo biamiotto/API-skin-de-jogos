@@ -7,11 +7,9 @@ const getAllSkins = (req, res) => {
         total: skins.length,
         skins: skins
     });
-
-    // Rota GETBYID - Lista Carro pelo ID
-
 }
 
+// Rota GETBYID - Lista Carro pelo ID
 const getSkinById = (req, res) => {
     const { id } = req.params;
 
@@ -134,7 +132,7 @@ const updateSkin = (req, res) => {
     skins.splice(0, skins.length, ...SkinsAtualizadas);
 
     const skinEditada = skins.find(s => s.id === idParaEditar);
-    res.status(200).json({
+   res.status(200).json({
         success: true,
         message: `Dados atualizados com sucesso!!`,
         skin: skinEditada
